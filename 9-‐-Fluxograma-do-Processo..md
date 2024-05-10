@@ -1,4 +1,4 @@
-#APP
+## APP
 ```mermaid
 flowchart TD;
     A[Início] --> B[Baixar APP] 
