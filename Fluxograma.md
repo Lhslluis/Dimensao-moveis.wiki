@@ -7,5 +7,4 @@ flowchart TD;
     --> D[Cadastrar usuário]
     --> E[Acessar]
     F --> E[Fim]
-    G --> E
 
