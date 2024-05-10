@@ -1,5 +1,3 @@
-# 7.2 REQUISITOS NÃO FUNCIONAIS
-
 | ITEM   | REQUISITO | CARACTERÍSTICA                                    |
 |--------|-----------|---------------------------------------------------|
 | RQNF001| O aplicativo deve garantir a conformidade com as diretrizes de acessibilidade WCAG (Web Content Accessibility Guidelines), oferecendo suporte para tecnologias assistivas, como leitores de tela e comandos de voz, para usuários com deficiências visuais, auditivas ou motoras.| Legalidade |
