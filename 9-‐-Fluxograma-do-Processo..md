@@ -8,9 +8,5 @@ flowchart TD;
     F --> E
     
 
-## Luis
-
-0101
-
 
 
