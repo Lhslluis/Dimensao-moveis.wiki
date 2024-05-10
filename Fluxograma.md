@@ -8,5 +8,5 @@ flowchart TD;
     E --> E[Acessar]
     E --> |NÃO| F[Fim]
     F -->|SIM| D[Consequência 2]
-    --> F[Fim]
+    F --> F[Fim]
 
