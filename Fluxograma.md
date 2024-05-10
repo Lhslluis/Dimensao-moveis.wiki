@@ -1,8 +1,9 @@
 #APP
 ```mermaid
-graph TD;
-    A[Inicio] --> B[Acessar PlayStore]
-    B -->|Opcao 1| C[Baixar APP]
-    B -->|Opcao 2| D[Não baixar APP]
+flowchart TD;
+    A[Início] --> B[Baixar APP]
+    B -->|Opção 1| C[Sim]
+    B -->|Opção 2| D[Não]
     C --> E[Fim]
     D --> E
+
