@@ -7,6 +7,6 @@ flowchart TD;
     --> D[Cadastrar usuário]
     E --> E[Acessar]
     E --> |NÃO| F[Fim]
-    C -->|SIM| D[Consequência 2]
+    F -->|SIM| D[Consequência 2]
     --> F[Fim]
 
