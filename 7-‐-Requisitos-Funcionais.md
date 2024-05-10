@@ -1,4 +1,3 @@
-# 7.1 REQUISITOS FUNCIONAIS
 | REQUISITO FUNCIONAL | ITEM | REQUISITOS |
 |---------------------|------|------------|
 | RQF001 | Ajustes Manuais | Possibilita aos usuários mover, girar e redimensionar os móveis dentro do espaço virtual para experimentar diferentes layouts. |
