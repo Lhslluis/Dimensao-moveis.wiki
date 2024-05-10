@@ -1,12 +1,10 @@
 #APP
 ```mermaid
 flowchart TD;
-    A[Início] --> B[Acessar Playstore] --> C[Baixar APP]  
-    C -->|NÃO| F[Fim]
-    C -->|SIM| D[Cadastrar usuário]
-    --> D[Cadastrar usuário]
-    E --> E[Acessar]
-    E --> |NÃO| F[Fim]
-    F -->|SIM| D[Consequência 2]
-    F --> F[Fim]
+    A[Início] --> B[Pergunta]
+    B -->|Opção 1| C[Consequência 1]
+    B -->|Opção 2| D[Consequência 2]
+    C --> E[Fim]
+    D --> E
+
 
