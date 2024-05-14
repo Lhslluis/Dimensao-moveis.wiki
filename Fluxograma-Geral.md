@@ -1,0 +1,11 @@
+BAIXAR APP
+```mermaid
+flowchart TD;
+    A[Baixar APP] 
+    A --> B
+    A --> C
+    A --> D
+    A --> E
+    A --> F
+    A --> G
+    A --> H
