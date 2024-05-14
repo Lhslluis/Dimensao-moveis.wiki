@@ -2,9 +2,9 @@ BAIXAR APP
 ```mermaid
 flowchart TD;
     A[Baixar APP] 
-    A --> B
-    A --> C
-    A --> D
+    A --> B[Segurança da informação]
+    A --> C[Medição   de Espaços]
+    A --> D[Feedback do Usuario]
     A --> E
     A --> F
     A --> G
