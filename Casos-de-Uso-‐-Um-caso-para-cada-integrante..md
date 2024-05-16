@@ -243,3 +243,29 @@ Requisitos Relacionados|RQF020 - Medição de Espaços, RQF004 - Catálogo de M�
 | PASSO | AÇÃO |
 | 6.1 | O Cliente fecha a página de catálogos |
 | 6.2 | O sistema cancela a operação de adição de móvel |
+
+
+| ALUNO | LUIZ GUMZ  |
+|---------------------|------|
+| UC001 | REGISTRO E AUTENTICAÇÃO DO USUÁRIO. |
+
+
+| CAMPO | DECRIÇÃO |
+|---------------------|------|
+| Requisitos relacionados | Segurança da Informação - Registro e Autenticação Segura |
+| Descrição detalhada | Um usuário novo solicita registro no aplicativo para acessar os recursos disponíveis. |
+| Pré-condições | O usuário fornece informações pessoais válidas e seguras |
+| Pós-condições | O usuário é registrado com sucesso e pode autenticar-se no aplicativo |
+| Atores principais | Usuário, sistema de registro e autenticação |
+| Atores secundários | Banco de dados de usuários e servidor de autenticação |
+| Gatilho | O usuário solicita registro no aplicativo |
+
+| FP  | FLUXO PRINCIPAL |
+|---------------------|------|
+| Passo | Ação |
+| 1 | O usuário inicia o processo de registrar no aplicativo |
+| 2 | O sistema solicita informações pessoais do usuário |
+| 3 | O usuário fornece os dados necessários |
+| 4 | O sistema valida as informações e verifica a identidade do usuário |
+| 5 | O usuário recebe confirmação de registro bem-sucedido |
+| 6 | O usuário pode agora autenticar-se usando suas credenciais |
