@@ -7,8 +7,8 @@ flowchart TD;
     B ---|INCLUI| C[Medição de Espaços]
     12 --- D[Adicionar Móveis]
     12 --- E[Exportação de Projetos]
-    B --- F[Ajustes Manuais]
-    A --> G[Segurança da informação]
+    1 --- F[Ajustes Manuais]
+    1 --> G[Segurança da informação]
     12 --> H[Feedback do Usuário]
     B --> b[Fluxo Principal]
     b --> 1[Acesso a tela]
@@ -89,7 +89,13 @@ flowchart TD;
     36 --> 30
     30 --> 37[Atualização do Projeto]
     G --> g[Fluxo Principal]
-    G --> g1[Fluxo Alternativo]
+    g --> 1
+    1 --> 55[Processo de Registro]
+    55 --> 56[Solicitação de Informações]
+    56 --> 57[Fornecimento de Dados]
+    57 --> 58[Validação de identidade]
+    58 --> 59[Confirmação de Registro]
+    59 --> B
     H --> h[Fluxo Principal]
     h --> 48
     48 --> 49
