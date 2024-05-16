@@ -226,7 +226,9 @@ Requisitos Relacionados|RQF020 - Medição de Espaços, RQF004 - Catálogo de M�
 | Atores Secundários | API de catálogo de móveis |
 | Gatilho | O cliente clica no botão de adicionar móvel |
 | Casos Incluídos | Nenhum |
+
 | FP  |FLUXO PRINCIPAL  |
+|---------------------|------|
 | PASSO | AÇÃO |
 | 1 | O cliente acessa o aplicativo Dimensão Móveis e faz login em sua conta |
 | 2 | O cliente navega até a seção onde seus projetos estão listados |
@@ -235,7 +237,9 @@ Requisitos Relacionados|RQF020 - Medição de Espaços, RQF004 - Catálogo de M�
 | 5 | O sistema abre uma página com diversos imóveis |
 | 6 | O cliente seleciona o móvel desejado |
 | 7 | O sistema inclui o móvel no projeto e fecha a página de catálogos |
+
 | FA | FLUXO ALTERNATIVO |
+|---------------------|------|
 | PASSO | AÇÃO |
 | 6.1 | O Cliente fecha a página de catálogos |
 | 6.2 | O sistema cancela a operação de adição de móvel |
