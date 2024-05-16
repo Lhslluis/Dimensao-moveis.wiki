@@ -166,3 +166,48 @@ Requisitos Relacionados|RQF020 - Medição de Espaços, RQF004 - Catálogo de M�
 |5| Preenchimento incompleto do formulário de feedback| O usuário preenche alguns, mas não todos os campos de feedback obrigatórios, e clica no botão “Enviar”.|
 |6| Validação do feedback| O sistema valida as informações inseridas e identifica que nem todos os campos obrigatórios foram preenchidos.|
 |7| Erro de validação| O sistema mostra uma mensagem de erro ao usuário, indicando que todos os campos obrigatórios devem ser preenchidos antes de enviar o feedback.|
+
+|ALUNO | LUCAS ANTONIO |
+|---------------------|------|
+|RQF020| MEDIÇÃO DE ESPAÇOS|
+
+|CAMPO |DESCRIÇÃO 
+|---------------------|------|
+|Requisitos Relacionados| Captura de espaços físicos e tecnologias de realidade aumentada.|
+|Descrição Detalhada| Permite aos usuários capturar e medir espaços físicos usando a câmera do dispositivo móvel ou sensores de realidade aumentada.|
+|Pré- Condições| O usuário deve ter acesso à câmera do dispositivo móvel ou sensores de realidade aumentada.|
+|Pós- Condições de Sucesso| O usuário captura e mede com precisão o espaço físico desejado.|
+|Pós- Condições de Falha| Se a captura e medição do espaço físico falhar devido a problemas técnicos, o usuário recebe uma mensagem de erro apropriada.|
+|Atores Principais| Usuário Registrado: O usuário que utiliza a funcionalidade de medição de espaços.|
+|Atores Secundários| Tecnologia de Realidade Aumentada: Se a funcionalidade faz uso de tecnologias de AR, esta será um ator secundário.|
+|Gatilho| O usuário seleciona a opção de medição de espaço dentro do aplicativo.|
+|Casos Incluídos| Captura de Espaço: O usuário utiliza a câmera ou sensores de AR para capturar o espaço físico.|
+||Medição de Espaço: O sistema processa as informações capturadas e fornece medições precisas do espaço.|
+|Feedback ao Usuário| O aplicativo fornece feedback sobre o sucesso ou falha da captura e medição do espaço físico.|
+
+
+| FP| FLUXO PRINCIPAL | 
+|---------------------|------|
+|PASSO|AÇÃO| DESCRIÇÃO|
+|1|O usuário acessa o aplicativo Dimensão Móveis e faz login em sua conta.|
+|2|O usuário navega até a seção onde seus projetos estão listados.|
+|3|O usuário seleciona o projeto para o qual deseja capturar e medir um espaço físico.|
+|4|Dentro do projeto selecionado, o usuário opta por capturar e medir um espaço físico usando a câmera do dispositivo ou os sensores de realidade aumentada.|
+|5|O sistema inicia o processo de captura e medição do espaço físico, utilizando a tecnologia disponível.|
+|6|Após a conclusão da captura e medição, o sistema fornece ao usuário as dimensões e outras informações relevantes do espaço físico.|
+|7|O usuário tem a opção de salvar as medidas no projeto atual, compartilhar as informações ou utilizá-las em outras funcionalidades do aplicativo.|
+
+
+|FA |FLUXO ALTERNATIVO|
+|---------------------|------|
+|PASSO|AÇÃO| DESCRIÇÃO|
+|1|Em vez de selecionar um projeto existente, o usuário opta por criar um novo projeto para capturar e medir um espaço físico.|
+|2|Durante a criação do novo projeto, o usuário encontra a opção de capturar e medir um espaço físico disponível.|
+|3|O usuário segue os passos para capturar e medir o espaço físico conforme descrito no fluxo principal.|
+|4|Se ocorrer uma falha durante o processo de captura e medição devido a problemas técnicos, o usuário recebe feedback adequado e pode tentar novamente após resolver o problema.|
+| Pós | Pós- Condições de Sucesso |
+|1|O usuário obtém com precisão as dimensões do espaço físico desejado.|
+|2|As medidas são disponibilizadas para uso dentro do aplicativo.|
+| Pós |Pós -Condições de Falha|
+|1|Se ocorrer uma falha durante a captura e medição do espaço físico, o usuário recebe feedback apropriado e pode tentar novamente ou buscar suporte técnico conforme necessário.|
+
