@@ -211,10 +211,12 @@ Requisitos Relacionados|RQF020 - Medição de Espaços, RQF004 - Catálogo de M�
 | Pós |Pós -Condições de Falha|
 |1|Se ocorrer uma falha durante a captura e medição do espaço físico, o usuário recebe feedback apropriado e pode tentar novamente ou buscar suporte técnico conforme necessário.|
 
-| Aluno | Igor Machado |
+| ALUNO | IGOR MACHADO |
 |---------------------|------|
 | UC007 | Adicionar móveis |
+
 | CAMPO | DESCRIÇÃO |
+|---------------------|------|
 | Requisitos Relacionados | RQF004 - Catálogo de Móveis. |
 | Descrição Detalhada | O cliente adiciona móveis a um projeto a partir de um catálogo. |
 | Pré- Condições | O cliente deve estar autenticado e ter um projeto criado. |
