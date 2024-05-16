@@ -211,3 +211,29 @@ Requisitos Relacionados|RQF020 - Medição de Espaços, RQF004 - Catálogo de M�
 | Pós |Pós -Condições de Falha|
 |1|Se ocorrer uma falha durante a captura e medição do espaço físico, o usuário recebe feedback apropriado e pode tentar novamente ou buscar suporte técnico conforme necessário.|
 
+| Aluno | Igor Machado |
+|---------------------|------|
+| UC007 | Adicionar móveis |
+| CAMPO | DESCRIÇÃO |
+| Requisitos Relacionados | RQF004 - Catálogo de Móveis. |
+| Descrição Detalhada | O cliente adiciona móveis a um projeto a partir de um catálogo. |
+| Pré- Condições | O cliente deve estar autenticado e ter um projeto criado. |
+| Pós - Condições de Sucesso | O projeto tem a adição de um novo móvel |
+| Pós - Condições de Falha | O cliente recebe uma mensagem de erro referente ao motivo pela falha na adição do móvel |
+| Atores Principais | Cliente |
+| Atores Secundários | API de catálogo de móveis |
+| Gatilho | O cliente clica no botão de adicionar móvel |
+| Casos Incluídos | Nenhum |
+| FP  |FLUXO PRINCIPAL  |
+| PASSO | AÇÃO |
+| 1 | O cliente acessa o aplicativo Dimensão Móveis e faz login em sua conta |
+| 2 | O cliente navega até a seção onde seus projetos estão listados |
+| 3 | O cliente seleciona o projeto que deseja entrar |
+| 4 | O cliente clica em adicionar móvel |
+| 5 | O sistema abre uma página com diversos imóveis |
+| 6 | O cliente seleciona o móvel desejado |
+| 7 | O sistema inclui o móvel no projeto e fecha a página de catálogos |
+| FA | FLUXO ALTERNATIVO |
+| PASSO | AÇÃO |
+| 6.1 | O Cliente fecha a página de catálogos |
+| 6.2 | O sistema cancela a operação de adição de móvel |
