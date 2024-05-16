@@ -126,3 +126,43 @@ Requisitos Relacionados|RQF020 - Medição de Espaços, RQF004 - Catálogo de M�
 | 10 | Opções de Recuperação |  O usuário pode tentar exportar novamente selecionando um formato diferente, verificando sua conexão com a internet ou contatando o suporte técnico, se necessário.   |
 | 11 | Resolução do Problema | Após resolver o problema, o usuário tenta exportar o projeto novamente seguindo os passos adequados. |
 | 12 | Conclusão | Uma vez que a exportação é concluída com sucesso, o arquivo exportado está disponível para uso conforme necessário. |
+
+
+|ALUNO | LUIS LIMA |
+|---------------------|------|
+|RQF0010| FEEDBACK DOS USUÁRIOS|
+
+|CAMPO|DECRIÇÃO|
+|---------------------|------|
+|Requisitos Relacionados| Autenticação do usuário: O usuário deve estar autenticado para fornecer feedback.  Interface do usuário: Deve haver uma interface intuitiva para coletar feedback do usuário. Processamento de feedback: O sistema deve ser capaz de processar e armazenar feedback.|
+|Descrição Detalhada| O recurso “Feedback dos Usuários” permite que os usuários forneçam feedback sobre sua experiência com o aplicativo. Os usuários podem classificar sua experiência e fornecer comentários detalhados. Este feedback é então processado e armazenado pelo sistema para análise futura.|
+|Pré- Condições| O usuário deve ter o aplicativo instalado em seu dispositivo móvel. O usuário deve estar logado no aplicativo.|
+|Pós - Condições de Sucesso| O feedback do usuário é coletado com sucesso. O feedback do usuário é armazenado para análise futura.|
+|Pós - Condições de Falha| O feedback do usuário não é coletado devido a um erro. O feedback do usuário não é armazenado devido a um erro.|
+|Atores Principais| Usuário: A pessoa que usa o aplicativo e fornece feedback.|
+|Atores Secundários| Sistema: O aplicativo que coleta e processa o feedback do usuário.|
+|Gatilho| O usuário decide fornecer feedback após usar o aplicativo.|
+|Casos Incluídos| Autenticação do usuário: O usuário deve estar autenticado para fornecer feedback. Visualização de móveis: O usuário deve ser capaz de visualizar os móveis em seu ambiente antes de fornecer feedback.|
+
+| FP| FLUXO PRINCIPAL | FP |
+|---------------------|------|------|
+|PASSO|AÇÃO| DESCRIÇÃO|
+|1| Navegação| O usuário navega pelo aplicativo e visualiza os móveis em seu ambiente real usando a funcionalidade de realidade aumentada.|
+|2| Decisão de fornecer feedback| Após visualizar os móveis, o usuário decide fornecer feedback sobre sua experiência.|
+|3| Acesso ao formulário de feedback| O usuário clica no botão “Feedback” no aplicativo.|
+|4| Apresentação do formulário de feedback| O sistema apresenta uma tela de feedback com campos para o usuário preencher, como classificação, comentários e sugestões.|
+|5| Preenchimento do formulário de feedback| O usuário preenche os campos de feedback e clica no botão “Enviar”.|
+|6| Validação do feedback| O sistema valida as informações inseridas e envia o feedback para o servidor.|
+|7| Processamento do feedback| O servidor processa o feedback e armazena as informações no banco de dados.|
+|8| Confirmação do recebimento do feedback| O sistema confirma o recebimento do feedback e agradece ao usuário.|
+
+|FA |FLUXO ALTERNATIVO|FA |
+|---------------------|------|------|
+|PASSO|AÇÃO| DESCRIÇÃO|
+|1| Navegação| O usuário navega pelo aplicativo e visualiza os móveis em seu ambiente real usando a funcionalidade de realidade aumentada.|
+|2| Decisão de fornecer feedback| Após visualizar os móveis, o usuário decide fornecer feedback sobre sua experiência.|
+|3| Acesso ao formulário de feedback| O usuário clica no botão “Feedback” no aplicativo.|
+|4| Apresentação do formulário de feedback| O sistema apresenta uma tela de feedback com campos para o usuário preencher, como classificação, comentários e sugestões.|
+|5| Preenchimento incompleto do formulário de feedback| O usuário preenche alguns, mas não todos os campos de feedback obrigatórios, e clica no botão “Enviar”.|
+|6| Validação do feedback| O sistema valida as informações inseridas e identifica que nem todos os campos obrigatórios foram preenchidos.|
+|7| Erro de validação| O sistema mostra uma mensagem de erro ao usuário, indicando que todos os campos obrigatórios devem ser preenchidos antes de enviar o feedback.|
