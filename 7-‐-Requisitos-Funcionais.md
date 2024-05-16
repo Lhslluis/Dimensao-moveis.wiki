@@ -1,5 +1,6 @@
 | REQUISITO FUNCIONAL | ITEM | REQUISITOS |
 |---------------------|------|------------|
+| RQF000 | Criar Projeto | Os usuários devem ser capazes de criar um novo projeto, definindo parâmetros iniciais como nome do projeto, tipo de espaço (ex.: sala de estar, cozinha, quarto), e dimensões básicas. Este recurso deve permitir a adição de elementos de design e a personalização do espaço desde o início.     |
 | RQF001 | Ajustes Manuais | Possibilita aos usuários mover, girar e redimensionar os móveis dentro do espaço virtual para experimentar diferentes layouts. |
 | RQF002 | Animação de Layouts | Possibilita a criação de animações que demonstrem como os móveis se encaixam e se movem dentro do espaço, facilitando a compreensão do design final.
 | RQF003 | Assistência de Realidade Aumentada | Oferecer assistência por meio de realidade aumentada para orientar os usuários na medição de espaços e posicionamento de móveis de forma precisa.
