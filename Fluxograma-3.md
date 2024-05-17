@@ -1,4 +1,4 @@
-ADICOONAR MÓVEIS
+ADICIONAR MÓVEIS
 ```mermaid
 flowchart TD;
     A1[👤 Usuário ]
