@@ -1,6 +1,5 @@
 | REQUISITO FUNCIONAL | ITEM | REQUISITOS |
 |---------------------|------|------------|
-| RQF000 | Criar Projeto | Os usuários devem ser capazes de criar um novo projeto, definindo parâmetros iniciais como nome do projeto, tipo de espaço (ex.: sala de estar, cozinha, quarto), e dimensões básicas. Este recurso deve permitir a adição de elementos de design e a personalização do espaço desde o início.     |
 | RQF001 | Ajustes Manuais | Possibilita aos usuários mover, girar e redimensionar os móveis dentro do espaço virtual para experimentar diferentes layouts. |
 | RQF002 | Animação de Layouts | Possibilita a criação de animações que demonstrem como os móveis se encaixam e se movem dentro do espaço, facilitando a compreensão do design final.
 | RQF003 | Assistência de Realidade Aumentada | Oferecer assistência por meio de realidade aumentada para orientar os usuários na medição de espaços e posicionamento de móveis de forma precisa.
@@ -29,5 +28,5 @@
 | RQF026 | Visualização de Móveis em Catálogo | Permite que os usuários naveguem por um extenso catálogo de móveis em 3D, organizado por categorias, estilos e marcas, para selecionar os itens desejados para seus projetos de design de interiores.
 | RQF027 | Visualização de Móveis em Tempo Real| Capacidade de visualizar modelos 3D de móveis em tempo real dentro do ambiente capturado pela câmera, com precisão e escala correta.
 | RQF028 | Visualização em Realidade Virtual| Permite aos usuários visualizar seus projetos de design de interiores em ambientes de realidade virtual, proporcionando uma experiência imersiva e detalhada.
-| RQF029 | Criação de Projetos | Permite o usuário criar um projeto novo |
+| RQF029 | Criar Projeto | Os usuários devem ser capazes de criar um novo projeto, definindo parâmetros iniciais como nome do projeto, tipo de espaço (ex.: sala de estar, cozinha, quarto), e dimensões básicas. Este recurso deve permitir a adição de elementos de design e a personalização do espaço desde o início.|
 | RQF030 | Registro e Autenticação |Permitir que os usuários se registrem e façam login no aplicativo Dimensão Móveis|
