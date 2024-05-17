@@ -241,8 +241,8 @@ Requisitos Relacionados|RQF020 - Medição de Espaços, RQF004 - Catálogo de M�
 | FA | FLUXO ALTERNATIVO |
 |---------------------|------|
 | PASSO | AÇÃO |
-| 6.1 | O Cliente fecha a página de catálogos |
-| 6.2 | O sistema cancela a operação de adição de móvel |
+| 5.1 | O Cliente fecha a página de catálogos |
+| 5.2 | O sistema cancela a operação de adição de móvel |
 
 
 | ALUNO | LUIZ GUMZ  |
