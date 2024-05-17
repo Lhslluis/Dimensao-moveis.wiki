@@ -30,4 +30,4 @@
 | RQF027 | Visualização de Móveis em Tempo Real| Capacidade de visualizar modelos 3D de móveis em tempo real dentro do ambiente capturado pela câmera, com precisão e escala correta.
 | RQF028 | Visualização em Realidade Virtual| Permite aos usuários visualizar seus projetos de design de interiores em ambientes de realidade virtual, proporcionando uma experiência imersiva e detalhada.
 | RQF029 | Criação de Projetos | Permite o usuário criar um projeto novo |
-| RQF029 | Registro e Autenticação |Permitir que os usuários se registrem e façam login no aplicativo Dimensão Móveis|
+| RQF030 | Registro e Autenticação |Permitir que os usuários se registrem e façam login no aplicativo Dimensão Móveis|
