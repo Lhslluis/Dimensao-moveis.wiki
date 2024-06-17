@@ -1,4 +1,4 @@
-### Diagrama de Classes UML
+### Diagrama de Classes UML 
 
 ```mermaid
 classDiagram
@@ -49,8 +49,15 @@ classDiagram
         + usuario: Usuario
     }
 
+    class SegurancaInformacao {
+        + politicasSeguranca: String[]
+        + revisarPoliticas(): void
+        + atualizarPoliticas(): void
+    }
+
     Usuario "1" --> "*" Feedback
     Usuario "1" --> "*" Projeto
     Projeto "1" --> "*" Espaco
     Espaco "1" --> "*" Movel
     Ajustes "1" --> "1" Usuario
+    SegurancaInformacao "1" --> "1" Usuario
